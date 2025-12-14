@@ -1,0 +1,5 @@
+html,body,#root{height:100%;}
+body{font-family:Inter, Arial, sans-serif; background:#f4f6f8}
+.app-content{padding:24px; max-width:1200px; margin:0 auto}
+.page-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.card-paper{padding:16px}
